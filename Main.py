@@ -1,8 +1,7 @@
 import os
 import threading
 import telebot
-from flask
-import Flask
+from flask import Flask
 
 TOKEN = 'https://core.telegram.org/bots/api'
 bot = telebot.TeleBot(TOKEN)
